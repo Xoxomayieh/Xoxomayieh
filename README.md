@@ -6,16 +6,14 @@
 
 &nbsp;🎀&nbsp; **she builds soft interfaces over hard engineering** &nbsp;🎀
 
-[![Portfolio](https://img.shields.io/badge/portfolio-hmtamayo.vercel.app-f6a5c0?style=for-the-badge&labelColor=fce4ec)](https://hmtamayo.vercel.app/)
-[![Email](https://img.shields.io/badge/say_hello-itshannahmariel-e78bb0?style=for-the-badge&labelColor=fce4ec&logo=gmail&logoColor=e78bb0)](mailto:itshannahmariel@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/linkedin-let's_connect-f6a5c0?style=for-the-badge&labelColor=fce4ec)](https://www.linkedin.com/in/hannah-mariel-tamayo-b9974a36b)
-[![Location](https://img.shields.io/badge/based_in-Cebu,_Philippines-f3b6d0?style=for-the-badge&labelColor=fce4ec)](#)
 
 </div>
 
 ---
 
 ## ⋆౨ৎ˚⟡˖ ࣪ &nbsp;hi, i'm hannah &nbsp; ⋆౨ৎ˚⟡˖ ࣪
+
+<img src="./assets/hannah.png" alt="Hannah's graduation portrait in a pixel frame, on a pixel sunset sky" width="230" align="right" />
 
 I'm a **Computer Engineering graduate from Cebu Technological University – Danao Campus**, and I like the sweet spot where clean, friendly design meets real systems work. Lately that has meant **full-stack web platforms, AI copilots and voice agents, and solar-powered IoT networks**.
 
@@ -232,6 +230,15 @@ An **Arduino + ESP32** feeder with ultrasonic sensors and an RTC module for prec
 
 <div align="center">
 <br/>
+
+<table>
+<tr>
+<td align="center" width="200"><a href="https://hmtamayo.vercel.app/"><img src="./assets/icon-portfolio.svg" alt="Portfolio" width="64" /></a><br/><a href="https://hmtamayo.vercel.app/"><b>Portfolio</b></a><br/><sub>hmtamayo.vercel.app</sub></td>
+<td align="center" width="200"><a href="mailto:itshannahmariel@gmail.com"><img src="./assets/icon-email.svg" alt="Say hello" width="64" /></a><br/><a href="mailto:itshannahmariel@gmail.com"><b>Say hello</b></a><br/><sub>itshannahmariel</sub></td>
+<td align="center" width="200"><a href="https://www.linkedin.com/in/hannah-mariel-tamayo-b9974a36b"><img src="./assets/icon-linkedin.svg" alt="LinkedIn" width="64" /></a><br/><a href="https://www.linkedin.com/in/hannah-mariel-tamayo-b9974a36b"><b>LinkedIn</b></a><br/><sub>let's connect</sub></td>
+<td align="center" width="200"><img src="./assets/icon-location.svg" alt="Based in" width="64" /><br/><b>Based in</b><br/><sub>Cebu, Philippines</sub></td>
+</tr>
+</table>
 
 *⋆ ˚｡⋆୨୧˚ &nbsp; thanks for stopping by — have a lovely day &nbsp; ˚୨୧⋆｡˚ ⋆*
 
