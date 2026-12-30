@@ -4,51 +4,46 @@
 
 <br/>
 
-&nbsp;🎀&nbsp; **she builds soft interfaces over hard engineering** &nbsp;🎀
-
+**Soft interfaces over hard engineering**
 
 </div>
 
----
-
-## ⋆౨ৎ˚⟡˖ ࣪ &nbsp;hi, i'm hannah &nbsp; ⋆౨ৎ˚⟡˖ ࣪
+<h2><img src="./assets/head-hi.png" alt="Hi, I'm Hannah" width="100%" /></h2>
 
 <img src="./assets/hannah.png" alt="Hannah's graduation portrait in a pixel frame, on a pixel sunset sky" width="230" align="right" />
 
 I'm a **Computer Engineering graduate from Cebu Technological University – Danao Campus**, and I like the sweet spot where clean, friendly design meets real systems work. Lately that has meant **full-stack web platforms, AI copilots and voice agents, and solar-powered IoT networks**.
 
-- 🎀 &nbsp;**AI Engineer at OneTouch Networks** (Sep – Dec 2026) — developed and improved AI agents for phone calls and customer support, across backend logic, integrations, and dashboards
-- 🌸 &nbsp;**Full-Stack Developer at Spotter** (Jul – Aug 2026) — delivered a new feature end-to-end on a transportation-management web platform
-- 💗 &nbsp;**AI Solution Intern at OneTouch Networks** (Feb – Apr 2026) — built and integrated AI-driven tools into live business systems
-- 🌙 &nbsp;**Capstone:** an offline, solar-powered LoRa mesh network for disaster-prone communities in Danao City
-- 💌 &nbsp;Comfortable across the stack — **React, Next.js & Tailwind** on the front, **Django REST & FastAPI** on the back, **ESP32 & Arduino** on the bench
-- 🕯️ &nbsp;Academic Distinction Award (2022–2026) · consistent honor student since forever
-- 📫 &nbsp;Reach me at **itshannahmariel@gmail.com**
+- **AI Engineer at OneTouch Networks** (Sep – Dec 2026) — developed and improved AI agents for phone calls and customer support, across backend logic, integrations, and dashboards
+- **Full-Stack Developer at Spotter** (Jul – Aug 2026) — delivered a new feature end-to-end on a transportation-management web platform
+- **AI Solution Intern at OneTouch Networks** (Feb – Apr 2026) — built and integrated AI-driven tools into live business systems
+- **Capstone:** an offline, solar-powered LoRa mesh network for disaster-prone communities in Danao City
+- Comfortable across the stack — **React, Next.js & Tailwind** on the front, **Django REST & FastAPI** on the back, **ESP32 & Arduino** on the bench
+- Academic Distinction Award (2022–2026) · consistent honor student since forever
+- Reach me at **itshannahmariel@gmail.com**
 
----
-
-## ♡ &nbsp;my little toolkit &nbsp;♡
+<h2><img src="./assets/head-toolkit.png" alt="My toolkit" width="100%" /></h2>
 
 <div align="center">
 
-![C](https://img.shields.io/badge/C-f8bbd0?style=flat-square&logo=c&logoColor=8a4a6a) ![C++](https://img.shields.io/badge/C++-f8bbd0?style=flat-square&logo=cplusplus&logoColor=8a4a6a) ![Python](https://img.shields.io/badge/Python-f8bbd0?style=flat-square&logo=python&logoColor=8a4a6a) ![JavaScript](https://img.shields.io/badge/JavaScript-f8bbd0?style=flat-square&logo=javascript&logoColor=8a4a6a) ![TypeScript](https://img.shields.io/badge/TypeScript-f8bbd0?style=flat-square&logo=typescript&logoColor=8a4a6a) ![HTML5](https://img.shields.io/badge/HTML5-f8bbd0?style=flat-square&logo=html5&logoColor=8a4a6a) ![CSS3](https://img.shields.io/badge/CSS3-f8bbd0?style=flat-square&logo=css3&logoColor=8a4a6a)
+![C](https://img.shields.io/badge/C-cc2a70?style=flat-square&logo=c&logoColor=ffffff) ![C++](https://img.shields.io/badge/C++-cc2a70?style=flat-square&logo=cplusplus&logoColor=ffffff) ![Python](https://img.shields.io/badge/Python-cc2a70?style=flat-square&logo=python&logoColor=ffffff) ![JavaScript](https://img.shields.io/badge/JavaScript-cc2a70?style=flat-square&logo=javascript&logoColor=ffffff) ![TypeScript](https://img.shields.io/badge/TypeScript-cc2a70?style=flat-square&logo=typescript&logoColor=ffffff) ![HTML5](https://img.shields.io/badge/HTML5-cc2a70?style=flat-square&logo=html5&logoColor=ffffff) ![CSS3](https://img.shields.io/badge/CSS3-cc2a70?style=flat-square&logo=css3&logoColor=ffffff)
 
-![React](https://img.shields.io/badge/React-fce4ec?style=flat-square&logo=react&logoColor=e78bb0) ![Next.js](https://img.shields.io/badge/Next.js-fce4ec?style=flat-square&logo=nextdotjs&logoColor=e78bb0) ![MUI](https://img.shields.io/badge/MUI-fce4ec?style=flat-square&logo=mui&logoColor=e78bb0) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-fce4ec?style=flat-square&logo=tailwindcss&logoColor=e78bb0) ![Vite](https://img.shields.io/badge/Vite-fce4ec?style=flat-square&logo=vite&logoColor=e78bb0) ![GSAP](https://img.shields.io/badge/GSAP-fce4ec?style=flat-square&logo=greensock&logoColor=e78bb0) ![Three.js](https://img.shields.io/badge/Three.js-fce4ec?style=flat-square&logo=threedotjs&logoColor=e78bb0)
+![React](https://img.shields.io/badge/React-702f92?style=flat-square&logo=react&logoColor=ffffff) ![Next.js](https://img.shields.io/badge/Next.js-702f92?style=flat-square&logo=nextdotjs&logoColor=ffffff) ![MUI](https://img.shields.io/badge/MUI-702f92?style=flat-square&logo=mui&logoColor=ffffff) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-702f92?style=flat-square&logo=tailwindcss&logoColor=ffffff) ![Vite](https://img.shields.io/badge/Vite-702f92?style=flat-square&logo=vite&logoColor=ffffff) ![GSAP](https://img.shields.io/badge/GSAP-702f92?style=flat-square&logo=greensock&logoColor=ffffff) ![Three.js](https://img.shields.io/badge/Three.js-702f92?style=flat-square&logo=threedotjs&logoColor=ffffff)
 
-![Django](https://img.shields.io/badge/Django-f3d6e4?style=flat-square&logo=django&logoColor=8a4a6a) ![Django REST](https://img.shields.io/badge/DRF-f3d6e4?style=flat-square&logo=django&logoColor=8a4a6a) ![FastAPI](https://img.shields.io/badge/FastAPI-f3d6e4?style=flat-square&logo=fastapi&logoColor=8a4a6a) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-f3d6e4?style=flat-square&logo=postgresql&logoColor=8a4a6a) ![Supabase](https://img.shields.io/badge/Supabase-f3d6e4?style=flat-square&logo=supabase&logoColor=8a4a6a) ![Firebase](https://img.shields.io/badge/Firebase-f3d6e4?style=flat-square&logo=firebase&logoColor=8a4a6a)
+![Django](https://img.shields.io/badge/Django-37378c?style=flat-square&logo=django&logoColor=ffffff) ![Django REST](https://img.shields.io/badge/DRF-37378c?style=flat-square&logo=django&logoColor=ffffff) ![FastAPI](https://img.shields.io/badge/FastAPI-37378c?style=flat-square&logo=fastapi&logoColor=ffffff) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-37378c?style=flat-square&logo=postgresql&logoColor=ffffff) ![Supabase](https://img.shields.io/badge/Supabase-37378c?style=flat-square&logo=supabase&logoColor=ffffff) ![Firebase](https://img.shields.io/badge/Firebase-37378c?style=flat-square&logo=firebase&logoColor=ffffff)
 
-![LangChain](https://img.shields.io/badge/LangChain-fceef3?style=flat-square&logo=langchain&logoColor=e78bb0) ![LangGraph](https://img.shields.io/badge/LangGraph-fceef3?style=flat-square&logo=langgraph&logoColor=e78bb0) ![OpenAI](https://img.shields.io/badge/OpenAI_Realtime-fceef3?style=flat-square&logo=openai&logoColor=e78bb0) ![Gemini](https://img.shields.io/badge/Gemini-fceef3?style=flat-square&logo=googlegemini&logoColor=e78bb0) ![Twilio](https://img.shields.io/badge/Twilio-fceef3?style=flat-square&logo=twilio&logoColor=e78bb0) ![Zendesk](https://img.shields.io/badge/Zendesk-fceef3?style=flat-square&logo=zendesk&logoColor=e78bb0)
+![LangChain](https://img.shields.io/badge/LangChain-8f1a50?style=flat-square&logo=langchain&logoColor=ffffff) ![LangGraph](https://img.shields.io/badge/LangGraph-8f1a50?style=flat-square&logo=langgraph&logoColor=ffffff) ![OpenAI](https://img.shields.io/badge/OpenAI_Realtime-8f1a50?style=flat-square&logo=openai&logoColor=ffffff) ![Gemini](https://img.shields.io/badge/Gemini-8f1a50?style=flat-square&logo=googlegemini&logoColor=ffffff) ![Twilio](https://img.shields.io/badge/Twilio-8f1a50?style=flat-square&logo=twilio&logoColor=ffffff) ![Zendesk](https://img.shields.io/badge/Zendesk-8f1a50?style=flat-square&logo=zendesk&logoColor=ffffff)
 
-![Git](https://img.shields.io/badge/Git-fdf2f6?style=flat-square&logo=git&logoColor=8a4a6a) ![Docker](https://img.shields.io/badge/Docker-fdf2f6?style=flat-square&logo=docker&logoColor=8a4a6a) ![Figma](https://img.shields.io/badge/Figma-fdf2f6?style=flat-square&logo=figma&logoColor=8a4a6a) ![Vercel](https://img.shields.io/badge/Vercel-fdf2f6?style=flat-square&logo=vercel&logoColor=8a4a6a) ![Linux](https://img.shields.io/badge/Linux-fdf2f6?style=flat-square&logo=linux&logoColor=8a4a6a) ![pytest](https://img.shields.io/badge/pytest-fdf2f6?style=flat-square&logo=pytest&logoColor=8a4a6a) ![Arduino](https://img.shields.io/badge/Arduino-fdf2f6?style=flat-square&logo=arduino&logoColor=8a4a6a)
+![Git](https://img.shields.io/badge/Git-1d2f7c?style=flat-square&logo=git&logoColor=ffffff) ![Docker](https://img.shields.io/badge/Docker-1d2f7c?style=flat-square&logo=docker&logoColor=ffffff) ![Figma](https://img.shields.io/badge/Figma-1d2f7c?style=flat-square&logo=figma&logoColor=ffffff) ![Vercel](https://img.shields.io/badge/Vercel-1d2f7c?style=flat-square&logo=vercel&logoColor=ffffff) ![Linux](https://img.shields.io/badge/Linux-1d2f7c?style=flat-square&logo=linux&logoColor=ffffff) ![pytest](https://img.shields.io/badge/pytest-1d2f7c?style=flat-square&logo=pytest&logoColor=ffffff) ![Arduino](https://img.shields.io/badge/Arduino-1d2f7c?style=flat-square&logo=arduino&logoColor=ffffff)
 
 </div>
 
 <details>
-<summary><b>🌷 &nbsp;peek at the full pantry &nbsp;🌷</b></summary>
+<summary><b>See the full list</b></summary>
 
 <br/>
 
-| ✿ area | ✿ tools |
+| Area | Tools |
 |---|---|
 | **Languages** | C, C++, Python, JavaScript, TypeScript, HTML, CSS, MATLAB |
 | **Frontend** | React, Next.js, MUI (Material UI), Tailwind CSS, Vite, GSAP, Three.js, Remotion |
@@ -63,9 +58,7 @@ I'm a **Computer Engineering graduate from Cebu Technological University – Dan
 
 </details>
 
----
-
-## ❀ &nbsp;try them live &nbsp;❀
+<h2><img src="./assets/head-live.png" alt="Try them live" width="100%" /></h2>
 
 <table>
 <tr>
@@ -88,12 +81,10 @@ I'm a **Computer Engineering graduate from Cebu Technological University – Dan
 </tr>
 </table>
 
----
-
-## ✧ &nbsp;things i've made &nbsp;✧
+<h2><img src="./assets/head-projects.png" alt="The engineering is under the surface" width="100%" /></h2>
 
 <details open>
-<summary><b>📞 &nbsp;Emma — AI Calling Agent for Service Campaigns</b> &nbsp;·&nbsp; <i>2026, work project</i></summary>
+<summary><img src="./assets/fish-pink.svg" alt="" width="22" />&nbsp; <b>Emma — AI Calling Agent for Service Campaigns</b> &nbsp;·&nbsp; <i>2026, work project</i></summary>
 
 <br/>
 
@@ -106,7 +97,7 @@ A separate calling agent extended from Aileen, built with **Python, FastAPI, Ope
 </details>
 
 <details>
-<summary><b>🎧 &nbsp;Sarah — AI Support Agent for Zendesk</b> &nbsp;·&nbsp; <i>2026, work project</i></summary>
+<summary><img src="./assets/fish-blue.svg" alt="" width="22" />&nbsp; <b>Sarah — AI Support Agent for Zendesk</b> &nbsp;·&nbsp; <i>2026, work project</i></summary>
 
 <br/>
 
@@ -119,7 +110,7 @@ A support agent for **tickets, phone, and chat**, extended with **FastAPI, Gemin
 </details>
 
 <details>
-<summary><b>🚚 &nbsp;HAULR — AI-Powered HOS Trip Planner & ELD Log Generator</b> &nbsp;·&nbsp; <i>2026, full-stack project</i></summary>
+<summary><img src="./assets/fish-pink.svg" alt="" width="22" />&nbsp; <b>HAULR — AI-Powered HOS Trip Planner & ELD Log Generator</b> &nbsp;·&nbsp; <i>2026, full-stack project</i></summary>
 
 <br/>
 
@@ -132,7 +123,7 @@ A full-stack trip planner for U.S. truckers, built with **React, TypeScript, and
 </details>
 
 <details>
-<summary><b>🎀 &nbsp;Aileen — AI-Powered Outbound Calling System</b> &nbsp;·&nbsp; <i>2026, work project</i></summary>
+<summary><img src="./assets/fish-blue.svg" alt="" width="22" />&nbsp; <b>Aileen — AI-Powered Outbound Calling System</b> &nbsp;·&nbsp; <i>2026, work project</i></summary>
 
 <br/>
 
@@ -146,7 +137,7 @@ An AI voice-calling platform that actually dials out. Built with **FastAPI, Open
 </details>
 
 <details>
-<summary><b>🌙 &nbsp;DanaOne Line — Solar-Powered LoRa Emergency Network</b> &nbsp;·&nbsp; <i>2026, capstone</i></summary>
+<summary><img src="./assets/fish-pink.svg" alt="" width="22" />&nbsp; <b>DanaOne Line — Solar-Powered LoRa Emergency Network</b> &nbsp;·&nbsp; <i>2026, capstone</i></summary>
 
 <br/>
 
@@ -159,7 +150,7 @@ An **offline** communication network for disaster-prone communities in Danao Cit
 </details>
 
 <details>
-<summary><b>🏪 &nbsp;Patas — Rent Management App for Stalls & Small Shops</b> &nbsp;·&nbsp; <i>2026, personal project</i></summary>
+<summary><img src="./assets/fish-blue.svg" alt="" width="22" />&nbsp; <b>Patas — Rent Management App for Stalls & Small Shops</b> &nbsp;·&nbsp; <i>2026, personal project</i></summary>
 
 <br/>
 
@@ -172,7 +163,7 @@ A billing app for stall and shop owners in the Philippines, built with **Next.js
 </details>
 
 <details>
-<summary><b>🎬 &nbsp;Animated Stories — Filipino Short Films</b> &nbsp;·&nbsp; <i>2026, personal project</i></summary>
+<summary><img src="./assets/fish-pink.svg" alt="" width="22" />&nbsp; <b>Animated Stories — Filipino Short Films</b> &nbsp;·&nbsp; <i>2026, personal project</i></summary>
 
 <br/>
 
@@ -184,7 +175,7 @@ Short animated horror films inspired by Filipino stories, with the first one on 
 </details>
 
 <details>
-<summary><b>📝 &nbsp;Meeting Assistant — Meeting Transcripts & Summaries</b> &nbsp;·&nbsp; <i>2026, personal project</i></summary>
+<summary><img src="./assets/fish-blue.svg" alt="" width="22" />&nbsp; <b>Meeting Assistant — Meeting Transcripts & Summaries</b> &nbsp;·&nbsp; <i>2026, personal project</i></summary>
 
 <br/>
 
@@ -195,7 +186,7 @@ A desktop app designed for live meeting transcripts and automatic summaries, usi
 </details>
 
 <details>
-<summary><b>📖 &nbsp;AIdapted — AI Adaptable Education Platform</b> &nbsp;·&nbsp; <i>2025</i></summary>
+<summary><img src="./assets/fish-pink.svg" alt="" width="22" />&nbsp; <b>AIdapted — AI Adaptable Education Platform</b> &nbsp;·&nbsp; <i>2025</i></summary>
 
 <br/>
 
@@ -208,7 +199,7 @@ An AI tutoring platform for learners from elementary to college.
 </details>
 
 <details>
-<summary><b>🐣 &nbsp;ChikaDing — Automated Chicken Feeding System</b> &nbsp;·&nbsp; <i>2025</i></summary>
+<summary><img src="./assets/fish-blue.svg" alt="" width="22" />&nbsp; <b>ChikaDing — Automated Chicken Feeding System</b> &nbsp;·&nbsp; <i>2025</i></summary>
 
 <br/>
 
@@ -219,17 +210,16 @@ An **Arduino + ESP32** feeder with ultrasonic sensors and an RTC module for prec
 
 </details>
 
----
+<h2><img src="./assets/head-lately.png" alt="Lately" width="100%" /></h2>
 
-## 🕯️ &nbsp;lately &nbsp;🕯️
+- Rebuilt [my portfolio](https://hmtamayo.vercel.app/) as a pixel-art Cebu harbour, with an AI assistant and a short film for every project
+- Going deeper on AI copilots — RAG, voice agents, and real-time audio pipelines
+- Animating Filipino stories in code
+- Open to AI engineering and full-stack roles — *let's talk!*
 
-- 🌸 &nbsp;Rebuilt [my portfolio](https://hmtamayo.vercel.app/) as a pixel-art Cebu harbour, with an AI assistant and a short film for every project
-- 💻 &nbsp;Going deeper on AI copilots — RAG, voice agents, and real-time audio pipelines
-- 📚 &nbsp;Animating Filipino stories in code
-- 🎀 &nbsp;Open to AI engineering and full-stack roles — *let's talk!*
+<h2><img src="./assets/head-contact.png" alt="You made it to the sea floor. Say hello." width="100%" /></h2>
 
 <div align="center">
-<br/>
 
 <table>
 <tr>
@@ -240,7 +230,7 @@ An **Arduino + ESP32** feeder with ultrasonic sensors and an RTC module for prec
 </tr>
 </table>
 
-*⋆ ˚｡⋆୨୧˚ &nbsp; thanks for stopping by — have a lovely day &nbsp; ˚୨୧⋆｡˚ ⋆*
+*Thanks for stopping by. Have a lovely day.*
 
 <a href="https://hmtamayo.vercel.app/"><img src="./assets/sea.gif" alt="A shoal of pixel fish that swims together to spell HIRE HANNAH" width="100%" /></a>
 
