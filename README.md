@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Hannah Mariel Tamayo — AI Engineer and Full-Stack Developer" width="100%" />
+<a href="https://hmtamayo.vercel.app/"><img src="./assets/harbour.gif" alt="Pixel art of Cebu harbour at sunset, with Hana waving from a pier. Hannah Mariel Tamayo, AI Engineer and Full-Stack Developer" width="100%" /></a>
 
 <br/>
 
@@ -234,5 +234,7 @@ An **Arduino + ESP32** feeder with ultrasonic sensors and an RTC module for prec
 <br/>
 
 *⋆ ˚｡⋆୨୧˚ &nbsp; thanks for stopping by — have a lovely day &nbsp; ˚୨୧⋆｡˚ ⋆*
+
+<a href="https://hmtamayo.vercel.app/"><img src="./assets/sea.gif" alt="A shoal of pixel fish that swims together to spell HIRE HANNAH" width="100%" /></a>
 
 </div>
