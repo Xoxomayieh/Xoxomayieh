@@ -6,7 +6,7 @@
 
 &nbsp;🎀&nbsp; **she builds soft interfaces over hard engineering** &nbsp;🎀
 
-[![Portfolio](https://img.shields.io/badge/portfolio-hmt--portfolio-f6a5c0?style=for-the-badge&labelColor=fce4ec)](https://hmt-portfolio-two.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/portfolio-hmtamayo.vercel.app-f6a5c0?style=for-the-badge&labelColor=fce4ec)](https://hmtamayo.vercel.app/)
 [![Email](https://img.shields.io/badge/say_hello-itshannahmariel-e78bb0?style=for-the-badge&labelColor=fce4ec&logo=gmail&logoColor=e78bb0)](mailto:itshannahmariel@gmail.com)
 [![Location](https://img.shields.io/badge/based_in-Cebu,_Philippines-f3b6d0?style=for-the-badge&labelColor=fce4ec)](#)
 
@@ -16,12 +16,13 @@
 
 ## ⋆౨ৎ˚⟡˖ ࣪ &nbsp;hi, i'm hannah &nbsp; ⋆౨ৎ˚⟡˖ ࣪
 
-I'm a **Computer Engineering graduate from Cebu Technological University – Danao Campus**, and I like the sweet spot where clean, friendly design meets real systems work. Lately that has meant **full-stack web platforms, AI copilots and voice agents, and solar-powered IoT networks** — all shipped, not just sketched.
+I'm a **Computer Engineering graduate from Cebu Technological University – Danao Campus**, and I like the sweet spot where clean, friendly design meets real systems work. Lately that has meant **full-stack web platforms, AI copilots and voice agents, and solar-powered IoT networks**.
 
-- 🌸 &nbsp;**Full-Stack Developer at Spotter** — shipped a new feature end-to-end (backend + frontend) on a transportation-management web platform, with code reviews and integration research alongside the dev team
-- 🎀 &nbsp;**AI Solutions Intern at OneTouch Network** — built and integrated AI-driven tools into live business systems
+- 🎀 &nbsp;**AI Engineer at OneTouch Networks** (Sep – Dec 2026) — developed and improved AI agents for phone calls and customer support, across backend logic, integrations, and dashboards
+- 🌸 &nbsp;**Full-Stack Developer at Spotter** (Jul – Aug 2026) — delivered a new feature end-to-end on a transportation-management web platform
+- 💗 &nbsp;**AI Solution Intern at OneTouch Networks** (Feb – Apr 2026) — built and integrated AI-driven tools into live business systems
 - 🌙 &nbsp;**Capstone:** an offline, solar-powered LoRa mesh network for disaster-prone communities in Danao City
-- 💌 &nbsp;Comfortable across the stack — **React, MUI & Tailwind** on the front, **Django REST & FastAPI** on the back, **ESP32 & Arduino** on the bench
+- 💌 &nbsp;Comfortable across the stack — **React, Next.js & Tailwind** on the front, **Django REST & FastAPI** on the back, **ESP32 & Arduino** on the bench
 - 🕯️ &nbsp;Academic Distinction Award (2022–2026) · consistent honor student since forever
 - 📫 &nbsp;Reach me at **itshannahmariel@gmail.com**
 
@@ -33,11 +34,11 @@ I'm a **Computer Engineering graduate from Cebu Technological University – Dan
 
 ![C](https://img.shields.io/badge/C-f8bbd0?style=flat-square&logo=c&logoColor=8a4a6a) ![C++](https://img.shields.io/badge/C++-f8bbd0?style=flat-square&logo=cplusplus&logoColor=8a4a6a) ![Python](https://img.shields.io/badge/Python-f8bbd0?style=flat-square&logo=python&logoColor=8a4a6a) ![JavaScript](https://img.shields.io/badge/JavaScript-f8bbd0?style=flat-square&logo=javascript&logoColor=8a4a6a) ![TypeScript](https://img.shields.io/badge/TypeScript-f8bbd0?style=flat-square&logo=typescript&logoColor=8a4a6a) ![HTML5](https://img.shields.io/badge/HTML5-f8bbd0?style=flat-square&logo=html5&logoColor=8a4a6a) ![CSS3](https://img.shields.io/badge/CSS3-f8bbd0?style=flat-square&logo=css3&logoColor=8a4a6a)
 
-![React](https://img.shields.io/badge/React-fce4ec?style=flat-square&logo=react&logoColor=e78bb0) ![MUI](https://img.shields.io/badge/MUI-fce4ec?style=flat-square&logo=mui&logoColor=e78bb0) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-fce4ec?style=flat-square&logo=tailwindcss&logoColor=e78bb0) ![Vite](https://img.shields.io/badge/Vite-fce4ec?style=flat-square&logo=vite&logoColor=e78bb0) ![GSAP](https://img.shields.io/badge/GSAP-fce4ec?style=flat-square&logo=greensock&logoColor=e78bb0)
+![React](https://img.shields.io/badge/React-fce4ec?style=flat-square&logo=react&logoColor=e78bb0) ![Next.js](https://img.shields.io/badge/Next.js-fce4ec?style=flat-square&logo=nextdotjs&logoColor=e78bb0) ![MUI](https://img.shields.io/badge/MUI-fce4ec?style=flat-square&logo=mui&logoColor=e78bb0) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-fce4ec?style=flat-square&logo=tailwindcss&logoColor=e78bb0) ![Vite](https://img.shields.io/badge/Vite-fce4ec?style=flat-square&logo=vite&logoColor=e78bb0) ![GSAP](https://img.shields.io/badge/GSAP-fce4ec?style=flat-square&logo=greensock&logoColor=e78bb0) ![Three.js](https://img.shields.io/badge/Three.js-fce4ec?style=flat-square&logo=threedotjs&logoColor=e78bb0)
 
 ![Django](https://img.shields.io/badge/Django-f3d6e4?style=flat-square&logo=django&logoColor=8a4a6a) ![Django REST](https://img.shields.io/badge/DRF-f3d6e4?style=flat-square&logo=django&logoColor=8a4a6a) ![FastAPI](https://img.shields.io/badge/FastAPI-f3d6e4?style=flat-square&logo=fastapi&logoColor=8a4a6a) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-f3d6e4?style=flat-square&logo=postgresql&logoColor=8a4a6a) ![Supabase](https://img.shields.io/badge/Supabase-f3d6e4?style=flat-square&logo=supabase&logoColor=8a4a6a) ![Firebase](https://img.shields.io/badge/Firebase-f3d6e4?style=flat-square&logo=firebase&logoColor=8a4a6a)
 
-![LangChain](https://img.shields.io/badge/LangChain-fceef3?style=flat-square&logo=langchain&logoColor=e78bb0) ![LangGraph](https://img.shields.io/badge/LangGraph-fceef3?style=flat-square&logo=langgraph&logoColor=e78bb0) ![OpenAI](https://img.shields.io/badge/OpenAI_Realtime-fceef3?style=flat-square&logo=openai&logoColor=e78bb0) ![Gemini](https://img.shields.io/badge/Gemini-fceef3?style=flat-square&logo=googlegemini&logoColor=e78bb0) ![Twilio](https://img.shields.io/badge/Twilio-fceef3?style=flat-square&logo=twilio&logoColor=e78bb0)
+![LangChain](https://img.shields.io/badge/LangChain-fceef3?style=flat-square&logo=langchain&logoColor=e78bb0) ![LangGraph](https://img.shields.io/badge/LangGraph-fceef3?style=flat-square&logo=langgraph&logoColor=e78bb0) ![OpenAI](https://img.shields.io/badge/OpenAI_Realtime-fceef3?style=flat-square&logo=openai&logoColor=e78bb0) ![Gemini](https://img.shields.io/badge/Gemini-fceef3?style=flat-square&logo=googlegemini&logoColor=e78bb0) ![Twilio](https://img.shields.io/badge/Twilio-fceef3?style=flat-square&logo=twilio&logoColor=e78bb0) ![Zendesk](https://img.shields.io/badge/Zendesk-fceef3?style=flat-square&logo=zendesk&logoColor=e78bb0)
 
 ![Git](https://img.shields.io/badge/Git-fdf2f6?style=flat-square&logo=git&logoColor=8a4a6a) ![Docker](https://img.shields.io/badge/Docker-fdf2f6?style=flat-square&logo=docker&logoColor=8a4a6a) ![Figma](https://img.shields.io/badge/Figma-fdf2f6?style=flat-square&logo=figma&logoColor=8a4a6a) ![Vercel](https://img.shields.io/badge/Vercel-fdf2f6?style=flat-square&logo=vercel&logoColor=8a4a6a) ![Linux](https://img.shields.io/badge/Linux-fdf2f6?style=flat-square&logo=linux&logoColor=8a4a6a) ![pytest](https://img.shields.io/badge/pytest-fdf2f6?style=flat-square&logo=pytest&logoColor=8a4a6a) ![Arduino](https://img.shields.io/badge/Arduino-fdf2f6?style=flat-square&logo=arduino&logoColor=8a4a6a)
 
@@ -51,14 +52,14 @@ I'm a **Computer Engineering graduate from Cebu Technological University – Dan
 | ✿ area | ✿ tools |
 |---|---|
 | **Languages** | C, C++, Python, JavaScript, TypeScript, HTML, CSS, MATLAB |
-| **Frontend** | React, MUI (Material UI), Tailwind CSS, Vite, GSAP |
+| **Frontend** | React, Next.js, MUI (Material UI), Tailwind CSS, Vite, GSAP, Three.js, Remotion |
 | **Backend & APIs** | Django, Django REST Framework, FastAPI, REST APIs, WebSockets, Webhooks, OAuth 2.0, APScheduler |
-| **AI** | OpenAI Realtime API, Gemini API, LangChain, LangGraph, RAG, pgvector |
-| **Integrations** | QuickBooks Online (Intuit) API, Slack API, Twilio, Leaflet |
-| **Data** | PostgreSQL, Supabase, Firebase |
+| **AI** | OpenAI Realtime API, OpenAI Agents SDK, Gemini API, LangChain, LangGraph, RAG, pgvector |
+| **Integrations** | Zendesk API, RingCentral API, Microsoft Graph API, Google Calendar API, QuickBooks Online (Intuit) API, Slack API, Twilio, Leaflet |
+| **Data** | PostgreSQL, Supabase, Firebase, Drizzle ORM |
 | **Hardware** | Arduino IDE, ESP32, LoRa, ultrasonic & RTC modules |
-| **Tooling** | Git, GitHub, Docker, VS Code, Cursor, v0, Claude Code, pytest, Bruno, Ngrok |
-| **Design & PM** | Figma, Canva, Linux, Trello, Jira |
+| **Tooling** | Git, GitHub, GitHub Actions, Docker, VS Code, Cursor, v0, Claude Code, pytest, Vitest, Playwright, Bruno, Ngrok |
+| **Design & PM** | Figma, Canva, Linux, Trello, Jira, Zendesk |
 | **Deploy** | Vercel, Railway, Replit |
 
 </details>
@@ -68,11 +69,37 @@ I'm a **Computer Engineering graduate from Cebu Technological University – Dan
 ## ✧ &nbsp;things i've made &nbsp;✧
 
 <details open>
-<summary><b>🚚 &nbsp;HAULR — AI-Powered HOS Trip Planner & ELD Log Generator</b> &nbsp;·&nbsp; <i>2026, personal project</i></summary>
+<summary><b>📞 &nbsp;Emma — AI Calling Agent for Service Campaigns</b> &nbsp;·&nbsp; <i>2026, work project</i></summary>
 
 <br/>
 
-A full-stack trip planner for U.S. truckers, built with **React, TypeScript, and Django REST Framework**.
+A separate calling agent extended from Aileen, built with **Python, FastAPI, OpenAI Realtime API, Twilio, React, and Supabase**.
+
+- Separate scripts, lead lists, and calling rules for **three campaigns**, managed from the dashboard
+- **Microsoft Teams booking** during the call, plus transfers, voicemail, callbacks, and return calls
+- Automatic follow-up emails after the call
+
+</details>
+
+<details>
+<summary><b>🎧 &nbsp;Sarah — AI Support Agent for Zendesk</b> &nbsp;·&nbsp; <i>2026, work project</i></summary>
+
+<br/>
+
+A support agent for **tickets, phone, and chat**, extended with **FastAPI, Gemini, and RAG**.
+
+- On a call, she can **create a ticket, email solution steps**, transfer to a person, and check or update an existing ticket
+- **AI triage** reads messages, screenshots, and PDFs, spots urgent, duplicate, and spam requests, then replies or routes them
+- After-hours replies in the customer's language, ticket follow-ups, and ticket closing
+
+</details>
+
+<details>
+<summary><b>🚚 &nbsp;HAULR — AI-Powered HOS Trip Planner & ELD Log Generator</b> &nbsp;·&nbsp; <i>2026, full-stack project</i></summary>
+
+<br/>
+
+A full-stack trip planner for U.S. truckers, built with **React, TypeScript, and Django REST Framework**. [**Visit HAULR →**](https://hannah-project-seven.vercel.app/)
 
 - Plans routes against **four federal Hours-of-Service limits**, with a deterministic compliance engine written as a pure Python module — independent of Django request handling
 - Auto-generates **FMCSA daily log sheets as SVG replicas** of the paper grid, exportable to PDF
@@ -90,6 +117,7 @@ An AI voice-calling platform that actually dials out. Built with **FastAPI, Open
 - Automated call scheduling, queue management, and retry logic for outbound campaigns
 - Persona-based AI conversations with real-time audio streaming
 - A React dashboard for client management, live call monitoring, and scheduling
+- Books meetings and texts confirmations on the call, then emails information after it ends
 
 </details>
 
@@ -103,6 +131,42 @@ An **offline** communication network for disaster-prone communities in Danao Cit
 - Solar-powered **ESP32 + LoRa** mesh nodes with multi-hop routing and Wi-Fi access points
 - Offline messaging, community updates, and offline maps over WebSockets
 - Browser-based interface for real-time coordination during disasters
+
+</details>
+
+<details>
+<summary><b>🏪 &nbsp;Patas — Rent Management App for Stalls & Small Shops</b> &nbsp;·&nbsp; <i>2026, personal project</i></summary>
+
+<br/>
+
+A billing app for stall and shop owners in the Philippines, built with **Next.js, TypeScript, PostgreSQL, and Drizzle ORM**. [**Visit Patas →**](https://patas-blond.vercel.app/)
+
+- Rent, electricity, and water billing with late fees, receipts, reports, and PDF statements
+- Private tenant pages in **Filipino and English** that show how each bill was computed
+- Flags reused payment reference numbers and tracks post-dated checks
+
+</details>
+
+<details>
+<summary><b>🎬 &nbsp;Animated Stories — Filipino Short Films</b> &nbsp;·&nbsp; <i>2026, personal project</i></summary>
+
+<br/>
+
+Short animated horror films inspired by Filipino stories, with the first one on TikTok.
+
+- 3D scenes, camera movement, and subtitles built in code with **Remotion, React, and Three.js**, with Claude Code as an AI assistant
+- Directed the story, characters, AI-generated Tagalog voices, and sound
+
+</details>
+
+<details>
+<summary><b>📝 &nbsp;Meeting Assistant — Meeting Transcripts & Summaries</b> &nbsp;·&nbsp; <i>2026, personal project</i></summary>
+
+<br/>
+
+A desktop app designed for live meeting transcripts and automatic summaries, using **Electron, TypeScript, and React**.
+
+- Designed to capture each side of the call separately, without a bot joining the meeting
 
 </details>
 
@@ -135,10 +199,10 @@ An **Arduino + ESP32** feeder with ultrasonic sensors and an RTC module for prec
 
 ## 🕯️ &nbsp;lately &nbsp;🕯️
 
-- 🌸 &nbsp;Shipping full-stack features in production and turning my macOS-desktop portfolio site into something I'm proud to hand out
-- 💻 &nbsp;Going deeper on AI copilots — RAG, LangGraph agents, and real-time audio pipelines
-- 📚 &nbsp;Studying Cisco networking and how hardware, cloud, and security fit together
-- 🎀 &nbsp;Open to junior software / AI engineering roles — *let's talk!*
+- 🌸 &nbsp;Rebuilt [my portfolio](https://hmtamayo.vercel.app/) as a pixel-art Cebu harbour, with an AI assistant and a short film for every project
+- 💻 &nbsp;Going deeper on AI copilots — RAG, voice agents, and real-time audio pipelines
+- 📚 &nbsp;Animating Filipino stories in code
+- 🎀 &nbsp;Open to AI engineering and full-stack roles — *let's talk!*
 
 <div align="center">
 <br/>
