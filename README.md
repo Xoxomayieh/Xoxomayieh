@@ -75,7 +75,7 @@ I'm a **Computer Engineering graduate from Cebu Technological University – Dan
 <a href="https://hannah-project-seven.vercel.app/"><img src="./assets/haulr.jpg" alt="HAULR showing a planned truck route from Los Angeles to Dallas" width="100%" /></a>
 <br/><b><a href="https://hannah-project-seven.vercel.app/">HAULR</a></b>
 <br/>AI trip planner for U.S. truckers
-<br/><a href="https://github.com/Xoxomayieh/hannah-project">see the code</a>
+<br/><a href="https://github.com/Xoxomayieh/haulr">see the code</a>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="https://patas-blond.vercel.app/"><img src="./assets/patas.jpg" alt="Patas home page with a sample stall bill" width="100%" /></a>
