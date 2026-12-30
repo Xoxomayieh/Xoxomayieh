@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Hannah Mariel Tamayo — Computer Engineer, Full-Stack & AI Developer" width="100%" />
+<img src="./assets/header.svg" alt="Hannah Mariel Tamayo — AI Engineer and Full-Stack Developer" width="100%" />
 
 <br/>
 
@@ -8,6 +8,7 @@
 
 [![Portfolio](https://img.shields.io/badge/portfolio-hmtamayo.vercel.app-f6a5c0?style=for-the-badge&labelColor=fce4ec)](https://hmtamayo.vercel.app/)
 [![Email](https://img.shields.io/badge/say_hello-itshannahmariel-e78bb0?style=for-the-badge&labelColor=fce4ec&logo=gmail&logoColor=e78bb0)](mailto:itshannahmariel@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/linkedin-let's_connect-f6a5c0?style=for-the-badge&labelColor=fce4ec)](https://www.linkedin.com/in/hannah-mariel-tamayo-b9974a36b)
 [![Location](https://img.shields.io/badge/based_in-Cebu,_Philippines-f3b6d0?style=for-the-badge&labelColor=fce4ec)](#)
 
 </div>
@@ -63,6 +64,31 @@ I'm a **Computer Engineering graduate from Cebu Technological University – Dan
 | **Deploy** | Vercel, Railway, Replit |
 
 </details>
+
+---
+
+## ❀ &nbsp;try them live &nbsp;❀
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://hannah-project-seven.vercel.app/"><img src="./assets/haulr.jpg" alt="HAULR showing a planned truck route from Los Angeles to Dallas" width="100%" /></a>
+<br/><b><a href="https://hannah-project-seven.vercel.app/">HAULR</a></b>
+<br/>AI trip planner for U.S. truckers
+<br/><a href="https://github.com/Xoxomayieh/hannah-project">see the code</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://patas-blond.vercel.app/"><img src="./assets/patas.jpg" alt="Patas home page with a sample stall bill" width="100%" /></a>
+<br/><b><a href="https://patas-blond.vercel.app/">Patas</a></b>
+<br/>Rent and utility billing for stall owners
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://hmtamayo.vercel.app/"><img src="./assets/portfolio.jpg" alt="Hannah's portfolio, a pixel-art Cebu harbour at night" width="100%" /></a>
+<br/><b><a href="https://hmtamayo.vercel.app/">My portfolio</a></b>
+<br/>A pixel-art Cebu harbour with an AI assistant
+</td>
+</tr>
+</table>
 
 ---
 

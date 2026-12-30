@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Hannah Mariel Tamayo — Computer Engineer, Full-Stack and AI Developer">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Hannah Mariel Tamayo — AI Engineer and Full-Stack Developer">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#fff6f9"/>
@@ -77,9 +77,9 @@
   <!-- subtitle with blinking caret -->
   <g transform="translate(600 208)" text-anchor="middle">
     <text font-family="'Courier New', Courier, monospace" font-size="21" letter-spacing="1.4"
-          fill="#8a4a6a">Computer Engineer &#183; Full-Stack &amp; AI Developer</text>
+          fill="#8a4a6a">AI Engineer &#183; Full-Stack Developer</text>
   </g>
-  <rect class="caret" x="922" y="192" width="10" height="22" fill="#d074a1"/>
+  <rect class="caret" x="852" y="192" width="10" height="22" fill="#d074a1"/>
 
   <!-- scalloped lace hem -->
   <g fill="#ffffff">
