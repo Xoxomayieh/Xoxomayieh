@@ -179,9 +179,9 @@ Short animated horror films inspired by Filipino stories, with the first one on 
 
 <br/>
 
-A desktop app designed for live meeting transcripts and automatic summaries, using **Electron, TypeScript, and React**.
+A desktop app for live meeting transcripts and automatic summaries, built with **Electron, TypeScript, and React**.
 
-- Designed to capture each side of the call separately, without a bot joining the meeting
+- A bot joins the call and writes the transcript while people talk
 
 </details>
 
